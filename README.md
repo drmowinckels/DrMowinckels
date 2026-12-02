@@ -82,15 +82,14 @@ stats](https://github-readme-stats.vercel.app/api?username=drmowinckels&show_ico
 To list files in a specific folder of a public GitHub repository using
 R, you can utilize the GitHub API. Here’s a concise example:
 
-🎉 [DrMowinckels.io](https://drmowinckels.io/) has **61** posts since
+🎉 [DrMowinckels.io](https://drmowinckels.io/) has **62** posts since
 **NA**!
 
 📅 That’s a post roughly every **NA** days, or about **NA** posts per
 month.
 
-✍️ The last post was published **NA** days ago ([“Why ggseg Atlases
-Became Function
-Calls”](https://drmowinckels.io/blog/atlases-as-functions)).
+✍️ The last post was published **NA** days ago ([“The NOT_CRAN Line I
+Dont Remember Writing”](https://drmowinckels.io/blog/not-cran)).
 
 😉 I’ll post as often as I am able, and hope people find it interesting.
 I’d love your feedback in the comments!
@@ -106,6 +105,7 @@ I’d love your feedback in the comments!
 
 | Date | Title |
 |:---|:---|
+| NA | [“The NOT_CRAN Line I Dont Remember Writing”](https://drmowinckels.io/blog/not-cran) |
 | NA | [“Why ggseg Atlases Became Function Calls”](https://drmowinckels.io/blog/atlases-as-functions) |
 | 2026-08-01 | [A Rust Crate, an R Package, and One Very Stubborn Windows Crash](https://drmowinckels.io/blog/rust-in-r-rambutan) |
 | NA | [“Outside My Stack: Building Entracte and Cairn With Claude”](https://drmowinckels.io/blog/outside-my-stack) |
@@ -181,4 +181,4 @@ I’d love your feedback in the comments!
 <img src="https://camo.githubusercontent.com/0ff8e3b5f017aed3d006a903cb50b7d7d6fd1fa6bf8e1c020270c6c7c76d0870/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f7374796c653d666f722d7468652d6261646765266d6573736167653d4170706c652b545626636f6c6f723d303030303030266c6f676f3d4170706c652b5456266c6f676f436f6c6f723d464646464646266c6162656c3d" />
 </p>
 
-*Updated 2026-11-25 07:06:37.827952*
+*Updated 2026-12-02 20:12:47.244625*
