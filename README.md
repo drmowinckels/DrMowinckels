@@ -55,7 +55,7 @@ stats](https://github-readme-stats.vercel.app/api?username=drmowinckels&show_ico
 
 <td>
 
-<img src="https://skillicons.dev/icons?i=js,regex&perline=3" />
+<img src="https://skillicons.dev/icons?i=js,regex,rust&perline=3" />
 </td>
 
 <td>
@@ -178,4 +178,4 @@ I’d love your feedback in the comments!
 <img src="https://camo.githubusercontent.com/0ff8e3b5f017aed3d006a903cb50b7d7d6fd1fa6bf8e1c020270c6c7c76d0870/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f7374796c653d666f722d7468652d6261646765266d6573736167653d4170706c652b545626636f6c6f723d303030303030266c6f676f3d4170706c652b5456266c6f676f436f6c6f723d464646464646266c6162656c3d" />
 </p>
 
-*Updated 2027-01-01 17:59:05.831825*
+*Updated 2027-01-01 18:00:22.66269*
