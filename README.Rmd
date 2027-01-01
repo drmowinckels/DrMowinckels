@@ -43,7 +43,7 @@ I work as a staff scientist at [the Center for Lifespan Changes in Brain and Cog
         <img alt="Hugo" src="https://img.shields.io/badge/Hugo-FF4088?style=for-the-badge&logo=hugo&logoColor=white" />
     </td>
     <td>
-      <img src="https://skillicons.dev/icons?i=js,regex&perline=3" />
+      <img src="https://skillicons.dev/icons?i=js,regex,rust&perline=3" />
     </td>
     <td>
       <img src="https://skillicons.dev/icons?i=matlab" />
