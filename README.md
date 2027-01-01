@@ -9,13 +9,13 @@
 
 I’m part of the [R-Ladies](https://rladies.org/) global team, where I
 particularly focus on the website development and maintenance, as well
-as the YouTube channel. I am a Certified [Sorftware
+as the YouTube channel. I am a Certified [Software
 Carpentry](https://software-carpentry.org/) Instructor, where I am able
 to teach git, bash and R lessons, and a Certified [Posit Tidyverse
 instructor](https://education.rstudio.com/trainers/people/mowinckel+athanasia/).
 
 I work as a staff scientist at [the Center for Lifespan Changes in Brain
-and Cognition](www.oslobrains.no) at the University of Oslo.
+and Cognition](https://www.lcbc.uio.no) at the University of Oslo.
 
 [![GitHub
 stats](https://github-readme-stats.vercel.app/api?username=drmowinckels&show_icons=true&theme=transparent)](https://github.com/anuraghazra/github-readme-stats)
@@ -47,15 +47,15 @@ stats](https://github-readme-stats.vercel.app/api?username=drmowinckels&show_ico
 
 <td>
 
-<img src="https://skillicons.dev/icons?i=r,bash,git,sass,html,css,bootstrap,github,githubactions,md&perline=3" />
+<img src="https://skillicons.dev/icons?i=r,bash,git,sass,html,css,bootstrap,github,githubactions,md,rust&perline=3" />
+<br>
+<img alt="Quarto" src="https://img.shields.io/badge/Quarto-39729E?style=for-the-badge&logo=quarto&logoColor=white" /><br>
+<img alt="Hugo" src="https://img.shields.io/badge/Hugo-FF4088?style=for-the-badge&logo=hugo&logoColor=white" />
 </td>
 
 <td>
 
-<img src="https://skillicons.dev/icons?i=js,regex&perline=3" /> <br>
-<img src="https://img.shields.io/badge/Airtable-18BFFF?style=for-the-badge&logo=Airtable&logoColor=white" /><br>
-<img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white" /><br>
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=Jenkins&logoColor=white" /><br>
+<img src="https://skillicons.dev/icons?i=js,regex&perline=3" />
 </td>
 
 <td>
@@ -78,9 +78,6 @@ stats](https://github-readme-stats.vercel.app/api?username=drmowinckels&show_ico
 </p>
 
 ## Blog posts
-
-To list files in a specific folder of a public GitHub repository using
-R, you can utilize the GitHub API. Here’s a concise example:
 
 🎉 [DrMowinckels.io](https://drmowinckels.io/) has **62** posts since
 **NA**!
@@ -181,4 +178,4 @@ I’d love your feedback in the comments!
 <img src="https://camo.githubusercontent.com/0ff8e3b5f017aed3d006a903cb50b7d7d6fd1fa6bf8e1c020270c6c7c76d0870/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f7374796c653d666f722d7468652d6261646765266d6573736167653d4170706c652b545626636f6c6f723d303030303030266c6f676f3d4170706c652b5456266c6f676f436f6c6f723d464646464646266c6162656c3d" />
 </p>
 
-*Updated 2026-12-30 05:02:04.92575*
+*Updated 2027-01-01 17:57:48.84094*
